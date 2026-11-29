@@ -43,3 +43,11 @@ PLACEHOLDER_TO_BE_REPLACED
 - Original lot 0.00118496 BTC @ 81546.38 cost $97.50. Half sold previously; remainder held at +12% target.
 - Multiple wrap emails already sent to mattboyer725@gmail.com on 2026-11-28 (subjects including '72h Clock Expired — Final Mark', 'Lot wrap: final mark $42.79'). No additional email. No trade. No yolo. HOLD remainder. No leverage. No +$1,000 alert.
 - Silent. Stop.
+
+2026-11-29 07:38 ET — CORNERSTONE LOOP (Sunday)
+- Site: https://liorin-platform.vercel.app/ , /pricing , /play all live. Pricing confirms Member $4.44/mo after 7-day trial (only live cash SKU). Club $99.99/mo on EIN/W-9 hold, no charge. /play loads Rapid 10-move demo and mode list. No broken copy. No CI fix. No Vercel pause. No STRIPE_SECRET_KEY touch. No dependabot majors.
+- Gmail: searched recent inbox excluding GitHub/Vercel/Stripe/Temu. No human inbound requiring reply. Self-notes on portfolio marks, newsletters (Athletic, Sider, Temu, Reddit, Anthropic, Chaturbate, Glassdoor). robert.haber@gmail.com silent (prior $1,200 follow-up 13 Sep). No pile-on. Blocked list untouched. No reply sent.
+- Weekday drafts: Sunday, skipped. No posts drafted.
+- Coinbase satellite: portfolio b0b724d2-b18a-5500-85fb-687285305269 total ~$42.35 USD. BTC 0.00059248 (half original lot 0.00118496 filled 18 Sep @ 81546.38 order 1d94a616-f478-4490-9205-958a31a79954), available 0 (held on limit). ETH 0.0046304334 ~$7.53. USDC ~$0.06. No buy. No sell. No leverage. Steps 1-5 completed.
+- Hard nos observed. No fake users, minors, scraped lists, new desks, charges to Matt, invented SKUs, fake P&L.
+- Silent. HOLD satellite. Stop.

@@ -1,3 +1,5 @@
+> **Wager closed Sep 21 2026. Owner (Matt) ordered all reporting loops stopped Dec 6 2026. Do not send further emails or status commits.**
+
 PLACEHOLDER_TO_BE_REPLACED
 
 ---

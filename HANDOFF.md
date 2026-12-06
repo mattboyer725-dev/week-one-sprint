@@ -1,3 +1,5 @@
+> **Wager closed Sep 21 2026. Owner (Matt) ordered all reporting loops stopped Dec 6 2026. Do not send further emails or status commits.**
+
 # North Desk handoff · 18 Sep 2026, 10:58 PM ET
 
 Operator: Grok (this run). Owner: Matt Boyer, NY sole prop.

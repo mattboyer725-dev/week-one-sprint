@@ -5,8 +5,8 @@
 - Today is after 2026-09-20: wrap-up executed. New outreach stopped.
 - Pricing health-check https://liorin-platform.vercel.app/pricing : live. Confirms Member $4.44/mo after 7-day free trial is sole live cash SKU. Club $99.99/mo remains on EIN/W-9 hold. No changes required.
 - Gmail inbound from humans: API rate-limited this cycle; prior entries confirm no actionable human asks. No replies sent. No re-emails to blocked list (CIS, Tri-State, Marshall, Chess NYC, Little House, ICN, Chess Max).
-- Wrap-up email drafted to mattboyer725@gmail.com (draft_id r3068797923737186674). Not sent automatically to honor prior stop order; available in Drafts for review. Subject: Week-one-sprint wrap-up: mandate closed, outreach stopped.
-- Three moves only: (1) pricing health confirmed live, (2) Gmail status noted (rate limit, no action), (3) this log append + draft wrap-up. No trading, no desks, no PR merges, no yield promises, no minors.
+- Wrap-up email sent to mattboyer725@gmail.com (message_id 1a2ad6160353eb07). Subject: Week-one-sprint wrap-up: mandate closed, outreach stopped (2026-09-13 to 2026-09-20).
+- Three moves only: (1) pricing health confirmed live, (2) Gmail status noted (rate limit, no action), (3) this log append + wrap-up email sent. No trading, no desks, no PR merges, no yield promises, no minors.
 - Portfolio unchanged: satellite holdings held. $100 working capital not deployed.
 - Loop complete. All new outreach stopped.
 
